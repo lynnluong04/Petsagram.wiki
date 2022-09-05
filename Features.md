@@ -16,6 +16,14 @@
 * Logged in users can update and delete their own comments
 * Logged in users can see all the comments(including their own comments) on any posts 
 
+## Likes
+* Logged in users can like and unlike posts
+* Users will be able to see the posts that they liked on their feed
+* Users can see the number of likes each of their post received
+* Users will be able to click on the number of likes on each post to see all the users that liked that post
+
+
+
 ## Future Features
 * saved posts 
 * hashtags 
