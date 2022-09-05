@@ -22,6 +22,12 @@
 * Users can see the number of likes each of their post received
 * Users will be able to click on the number of likes on each post to see all the users that liked that post
 
+# Following
+* Logged in users can follow other users to see their content
+* Users will only see posts of users they're following on their feed
+* Following can be mutual but does not have to be
+* Users can unfollow users they're following
+* Users can see a list of users that they're following and a list of users that are following them
 
 
 ## Future Features
